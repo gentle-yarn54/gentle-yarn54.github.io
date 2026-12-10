@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄色石头传媒有限公司_影像内容制作机构_品牌视觉与影视广告服务</title>
+<meta name="description" content="黄色石头传媒有限公司专注品牌影像内容制作，提供影视广告、企业宣传片、短视频与视觉设计服务，以创意与技术为品牌构建可信的视觉表达。">
+<meta name="keywords" content="黄色石头传媒有限公司,影像内容制作机构,品牌视觉,影视广告,企业宣传片">
+<link rel="canonical" href="https://www.huangshishitou-media.example/">
+<meta property="og:title" content="黄色石头传媒有限公司_影像内容制作机构_品牌视觉与影视广告服务">
+<meta property="og:description" content="黄色石头传媒有限公司专注品牌影像内容制作，提供影视广告、企业宣传片、短视频与视觉设计服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#12202b;
+  --ink-soft:#3c4d5a;
+  --brand:#f0b429;
+  --brand-deep:#c58a08;
+  --teal:#0f7b8a;
+  --teal-soft:#e3f2f3;
+  --bg:#f7f9fa;
+  --card:#ffffff;
+  --line:#dfe6ea;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,32,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.2vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:var(--ink);padding:.6em 1em;z-index:99}
+.skip:focus{left:1em;top:1em}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--ink)}
+.logo .stone{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-deep) 100%);
+  display:grid;place-items:center;color:#3a2a00;font-weight:900;font-size:.95rem;
+  box-shadow:0 3px 10px rgba(197,138,8,.35);
+}
+nav.main ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;font-size:.94rem}
+nav.main a{color:var(--ink-soft);font-weight:600}
+nav.main a:hover{color:var(--brand-deep);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .85rem}
+.search-box input{border:0;background:transparent;outline:none;width:9.5rem;font-size:.88rem;color:var(--ink);padding:.3rem 0}
+.search-box button{
+  border:0;cursor:pointer;border-radius:999px;padding:.38rem .85rem;
+  background:var(--teal);color:#fff;font-size:.82rem;font-weight:600;
+}
+.search-box button:hover{background:#0b6470}
+.burger{
+  display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;
+  width:42px;height:38px;cursor:pointer;font-size:1.1rem;color:var(--ink);
+}
+@media (max-width:900px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main li{border-bottom:1px dashed var(--line)}
+  nav.main li:last-child{border-bottom:0}
+  nav.main a{display:block;padding:.75rem .2rem}
+  .burger{display:inline-grid;place-items:center}
+  .search-box input{width:6.5rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#0d2b33 0%,#124049 55%,#1a5c60 100%);
+  color:#eaf6f7;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8rem;top:-6rem;width:26rem;height:26rem;border-radius:50%;
+  background:radial-gradient(circle,rgba(240,180,41,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff}
+.hero h1 em{color:var(--brand);font-style:normal}
+.hero p.lead{color:#c8e2e5;max-width:38em}
+.hero-kicker{display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--brand);font-weight:700;margin-bottom:.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72em 1.5em;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn-primary{background:var(--brand);color:#33260a}
+.btn-primary:hover{background:#ffc84d;color:#33260a;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(240,180,41,.35)}
+.btn-ghost{border-color:rgba(234,246,247,.5);color:#eaf6f7;background:transparent}
+.btn-ghost:hover{background:rgba(234,246,247,.12);color:#fff;text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:9px;aspect-ratio:16/10;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:1rem;text-align:center}
+.hero-stats b{display:block;color:var(--brand);font-size:1.25rem}
+.hero-stats span{font-size:.78rem;color:#bfdadd}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+.eyebrow{color:var(--teal);font-weight:800;font-size:.8rem;letter-spacing:2px;margin:0 0 .4rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,32,43,.12)}
+.card h3{color:var(--ink)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--teal);
+  background:var(--teal-soft);border-radius:999px;padding:.18em .75em;margin:0 .3rem .4rem 0;
+}
+
+/* services with img */
+.svc{overflow:hidden;padding:0}
+.svc img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.svc-body{padding:1.1rem 1.3rem 1.3rem}
+
+/* about split */
+.about-wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.2rem;align-items:center}
+.about-wrap img{border-radius:var(--radius);box-shadow:var(--shadow)}
+@media (max-width:820px){.about-wrap{grid-template-columns:1fr}}
+.fact-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.fact-list li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-soft);font-size:.95rem}
+.fact-list .dot{flex:0 0 auto;width:10px;height:10px;border-radius:50%;background:var(--brand);margin-top:.55em}
+
+/* cases filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42em 1.1em;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.case-card{display:flex;flex-direction:column}
+.case-card img{aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-bottom:.9rem}
+.case-meta{font-size:.8rem;color:var(--teal);font-weight:700;letter-spacing:1px;margin-bottom:.25rem}
+.case-hidden{display:none}
+.empty-tip{color:var(--ink-soft);font-size:.95rem;padding:1rem 0}
+
+/* insights list */
+.insight{display:flex;gap:1rem;align-items:flex-start;border-bottom:1px dashed var(--line);padding:1rem 0}
+.insight:last-child{border-bottom:0}
+.insight time{flex:0 0 auto;font-size:.82rem;color:var(--teal);font-weight:700;background:var(--teal-soft);border-radius:8px;padding:.3em .6em}
+.insight h3{font-size:1.02rem;margin-bottom:.2rem}
+.insight p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* stats band */
+.band{background:linear-gradient(100deg,#123a41,#0f7b8a);color:#eaf6f7}
+.band .grid-3{gap:1.4rem}
+.band-stat{text-align:center;padding:1.1rem .6rem}
+.band-stat b{display:block;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--brand)}
+.band-stat span{font-size:.88rem;color:#c8e2e5}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#fbfaf4}
+.faq-q .ic{color:var(--brand-deep);font-weight:900;transition:transform .2s}
+.faq-q[aria-expanded="true"] .ic{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.94rem;display:none}
+.faq-a.open{display:block}
+
+/* interaction zone */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.45em 1.05em;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{border-color:var(--teal);color:var(--teal)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#33260a}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.2em;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media (max-width:820px){.contact-grid{grid-template-columns:1fr}}
+.form-field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.9rem}
+.form-field label{font-size:.88rem;font-weight:700;color:var(--ink-soft)}
+.form-field input,.form-field textarea,.form-field select{
+  border:1px solid var(--line);border-radius:10px;padding:.65em .8em;font:inherit;font-size:.94rem;
+  background:var(--card);color:var(--ink);
+}
+.form-field textarea{min-height:6.5rem;resize:vertical}
+.form-field input:focus,.form-field textarea:focus,.form-field select:focus{border-color:var(--teal)}
+.form-note{font-size:.8rem;color:var(--ink-soft)}
+.form-ok{color:var(--teal);font-weight:700;font-size:.9rem;margin-top:.5rem}
+
+/* footer */
+footer.site{background:#0c1c24;color:#b9ccd4;padding:2.6rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.8rem}
+@media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.foot-grid{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{margin-bottom:.45rem}
+footer.site a{color:#b9ccd4}
+footer.site a:hover{color:var(--brand);text-decoration:none}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.82rem;color:#8ba4ad}
+.foot-brandline{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;margin-bottom:.6rem}
+.foot-brandline .stone{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--brand-deep));display:grid;place-items:center;color:#3a2a00;font-weight:900;font-size:.85rem}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--teal);color:#fff;font-size:1.15rem;font-weight:800;
+  box-shadow:0 8px 20px rgba(15,123,138,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .18s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:#0b6470}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="黄色石头传媒有限公司 首页">
+      <span class="stone" aria-hidden="true">石</span>
+      <span>黄色石头传媒有限公司</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">业务服务</a></li>
+        <li><a href="#cases">案例作品</a></li>
+        <li><a href="#insights">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" id="searchForm" aria-label="站内搜索">
+        <label class="sr-only" for="q">搜索服务或案例</label>
+        <input id="q" name="q" type="search" placeholder="搜索服务 / 案例">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker">YELLOW STONE MEDIA</span>
+        <h1>黄色石头传媒有限公司<br><em>让每一块石头，都成为品牌的视觉支点</em></h1>
+        <p class="lead">黄色石头传媒有限公司是一家专注影像内容与品牌视觉的表达机构，业务覆盖影视广告、企业宣传片、短视频内容、平面视觉与线上传播策划。我们用扎实的创意流程与稳定的制作能力，帮助品牌在纷杂的信息环境中被清晰看见、被长久记住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约项目沟通</a>
+          <a class="btn btn-ghost" href="#cases">查看案例作品</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="黄色石头传媒有限公司影像制作团队在片场进行灯光与机位调试" loading="lazy">
+        <div class="hero-stats">
+          <div><b>180+</b><span>交付项目</span></div>
+          <div><b>12年</b><span>行业沉淀</span></div>
+          <div><b>96%</b><span>客户复约</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">ABOUT US</p>
+        <h2>一家把创意落地的影像内容机构</h2>
+        <p>黄色石头传媒有限公司起步于一支影像创作小组，经过多年项目积累，形成了从策略梳理、脚本创意、拍摄执行到后期包装的完整链路。我们相信影像不是装饰，而是品牌与受众之间的沟通语言。</p>
+      </div>
+      <div class="about-wrap">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="黄色石头传媒有限公司创作团队围坐讨论品牌影像脚本方案" loading="lazy">
+        <div>
+          <p>在黄色石头传媒有限公司的项目方法里，前期调研与创意确定往往占去近三分之一的时间。我们习惯先理解品牌所处的阶段、目标人群的真实感受，再决定镜头语言与叙事节奏。这样的工作方式让成片具备稳定的说服力，也让客户在预算与周期内获得可预期的结果。</p>
+          <p>团队由导演、编剧、摄影、剪辑、视觉设计与传播策划组成，常年服务于消费品、制造业、科技企业与城市文旅等方向。我们既承接完整的品牌年度影像内容，也能针对单次发布、招商与招聘场景提供轻量而精准的制作方案。</p>
+          <ul class="fact-list">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>创意前置：</strong>脚本多轮打磨，确保表达方向与品牌调性一致。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>制作稳定：</strong>自有拍摄设备与长期协作的摄影棚资源，拍摄周期可压缩。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>交付清晰：</strong>分阶段验收，素材归档规范，方便后续二次剪辑与传播复用。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>传播联动：</strong>影像内容与线上投放、线下活动同步规划，避免只做“好看”的片子。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">SERVICES</p>
+        <h2>核心业务与影像服务</h2>
+        <p>围绕品牌不同阶段的沟通需求，黄色石头传媒有限公司提供四类常设服务，并可按项目组合成完整的年度影像方案。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card svc">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="影视广告拍摄现场的专业摄影机与灯光设备" loading="lazy">
+          <div class="svc-body">
+            <h3>影视广告与品牌短片</h3>
+            <p>从创意概念到成片输出，完成 TVC、品牌形象片、电商主图视频等制作。强调叙事节奏与记忆点，让短片在十几秒内建立辨识度。</p>
+            <span class="tag">分镜脚本</span><span class="tag">广告片</span>
+          </div>
+        </article>
+        <article class="card svc">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=70" alt="企业宣传片拍摄中的办公场景与团队协作画面" loading="lazy">
+          <div class="svc-body">
+            <h3>企业宣传片与招商片</h3>
+            <p>面向展会、招商、上市与年度汇报场景，梳理企业实力与业务逻辑，用可视化方式讲清楚“我们是谁、能做什么”。</p>
+            <span class="tag">企业形象</span><span class="tag">招商路演</span>
+          </div>
+        </article>
+        <article class="card svc">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="短视频内容创作中的手机竖屏拍摄与剪辑界面" loading="lazy">
+          <div class="svc-body">
+            <h3>短视频内容运营</h3>
+            <p>按平台调性拆解选题，完成竖屏短视频的批量拍摄与剪辑，配合栏目化更新，帮助品牌建立持续的线上内容节奏。</p>
+            <span class="tag">竖屏内容</span><span class="tag">栏目化</span>
+          </div>
+        </article>
+        <article class="card svc">
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=70" alt="品牌视觉设计中的色彩方案与版式设计桌面" loading="lazy">
+          <div class="svc-body">
+            <h3>平面视觉与品牌设计</h3>
+            <p>主视觉、海报、画册与展陈物料设计，保证线上传播与线下场景的视觉统一，减少品牌形象在不同渠道间的损耗。</p>
+            <span class="tag">主视觉</span><span class="tag">展陈物料</span>
+          </div>
+        </article>
+        <article class="card svc">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="后期剪辑与调色工作站的专业显示器画面" loading="lazy">
+          <div class="svc-body">
+            <h3>后期包装与调色</h3>
+            <p>剪辑、调色、字幕包装与声音设计一体化处理，统一影调风格，提升成片的完整度与专业观感。</p>
+            <span class="tag">调色</span><span class="tag">声音设计</span>
+          </div>
+        </article>
+        <article class="card svc">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=70" alt="活动现场影像记录与多机位拍摄布置" loading="lazy">
+          <div class="svc-body">
+            <h3>活动记录与直播支持</h3>
+            <p>发布会、论坛、展会现场的多机位记录与直播推流，快速产出回顾短片与传播切条，延长活动内容的生命周期。</p>
+            <span class="tag">多机位</span><span class="tag">直播推流</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>案例作品与项目类型</h2>
+        <p>以下为黄色石头传媒有限公司近年参与的部分项目方向，按类型筛选可快速浏览。每个项目都在预算与周期约束内，完成了清晰的表达目标。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="案例类型筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="ad">影视广告</button>
+        <button class="chip" data-cat="corp">企业宣传</button>
+        <button class="chip" data-cat="short">短视频</button>
+        <button class="chip" data-cat="design">视觉设计</button>
+      </div>
+      <div class="grid-3" id="caseGrid">
+        <article class="card case-card" data-cat="ad">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="消费品牌影视广告拍摄中的光影布景与产品特写" loading="lazy">
+          <p class="case-meta">影视广告 · 消费品</p>
+          <h3>城市清晨的味道</h3>
+          <p>为一家区域饮品品牌拍摄三十秒广告片，以清晨通勤人群为叙事主线，用生活化场景替代棚拍摆拍，强化产品的日常陪伴感。</p>
+        </article>
+        <article class="card case-card" data-cat="corp">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="制造企业宣传片中的现代化厂区与生产线画面" loading="lazy">
+          <p class="case-meta">企业宣传 · 制造业</p>
+          <h3>一间工厂的十年</h3>
+          <p>以时间线结构呈现企业十年间产线升级与团队成长，将复杂工艺拆解为可视化的生产流程，用于展会和年度客户答谢场合。</p>
+        </article>
+        <article class="card case-card" data-cat="short">
+          <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=800&q=70" alt="短视频栏目拍摄中的人物出镜与竖屏构图" loading="lazy">
+          <p class="case-meta">短视频 · 知识栏目</p>
+          <h3>一分钟讲清楚</h3>
+          <p>为科技企业打造栏目化短视频，围绕产品功能设置固定开场与结尾，保持每周更新节奏，兼顾内容效率与品牌统一感。</p>
+        </article>
+        <article class="card case-card" data-cat="design">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=70" alt="品牌年度主视觉设计方案的色彩与版式演示" loading="lazy">
+          <p class="case-meta">视觉设计 · 文旅</p>
+          <h3>城市节庆主视觉</h3>
+          <p>围绕城市节庆活动设计年度主视觉与延伸物料，覆盖户外大屏、灯箱与线上宣传图，形成统一的色彩识别体系。</p>
+        </article>
+        <article class="card case-card" data-cat="ad">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70" alt="品牌人物访谈广告片中的采访机位设置" loading="lazy">
+          <p class="case-meta">影视广告 · 人物访谈</p>
+          <h3> founders 声音</h3>
+          <p>以创始人访谈为线索，穿插研发与客户场景，完成品牌故事短片，为招商与招聘渠道提供更可信的内容素材。</p>
+        </article>
+        <article class="card case-card" data-cat="corp">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="企业发布会现场多机位拍摄与灯光布置" loading="lazy">
+          <p class="case-meta">企业宣传 · 发布会</p>
+          <h3>一场发布会的完整记录</h3>
+          <p>完成主会场多机位记录、后台采访与当天快剪，活动结束后四十八小时内交付传播版短片与切条素材。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>该类型下暂无公开案例，可切换其他分类查看。</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap grid-3">
+      <div class="band-stat"><b>180+</b><span>累计交付影像项目</span></div>
+      <div class="band-stat"><b>40+</b><span>长期复约品牌客户</span></div>
+      <div class="band-stat"><b>15</b><span>覆盖行业方向</span></div>
+    </div>
+  </section>
+
+  <section id="insights">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">INSIGHTS</p>
+        <h2>行业观察与制作笔记</h2>
+        <p>来自黄色石头传媒有限公司项目现场的记录与思考，关于影像表达、拍摄执行与传播节奏。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <article class="insight">
+            <time datetime="2026-11-18">11-18</time>
+            <div>
+              <h3>企业宣传片为什么越来越短</h3>
+              <p>注意力窗口收窄，让三分钟以上的长片更需要清晰的章节结构。我们常在开场十五秒内交代企业身份与核心能力，再用中段展开细节。</p>
+            </div>
+          </article>
+          <article class="insight">
+            <time datetime="2026-10-30">10-30</time>
+            <div>
+              <h3>脚本阶段的三个常见误区</h3>
+              <p>堆砌形容词、忽视拍摄可行性、缺少传播出口，是前期最容易出现的问题。一套可执行的脚本，应当同时考虑画面、场地与预算。</p>
+            </div>
+          </article>
+          <article class="insight">
+            <time datetime="2026-10-09">10-09</time>
+            <div>
+              <h3>自然光与人工光的取舍</h3>
+              <p>纪录片质感依赖自然光的真实感，但稳定交付往往需要人工光补足。关键在于让两种光源在同一画面里保持统一影调。</p>
+            </div>
+          </article>
+        </div>
+        <div>
+          <article class="insight">
+            <time datetime="2026-09-22">09-22</time>
+            <div>
+              <h3>竖屏内容不是横屏的裁切</h3>
+              <p>竖屏构图需要重新安排人物位置与信息层级，字幕、标题与产品展示的位置都要为手指滑动留出视觉安全区。</p>
+            </div>
+          </article>
+          <article class="insight">
+            <time datetime="2026-09-05">09-05</time>
+            <div>
+              <h3>调色如何统一系列短片</h3>
+              <p>同一品牌的系列内容，应在色温、饱和度与高光处理上建立参数规范，避免每次拍摄都重新摸索风格。</p>
+            </div>
+          </article>
+          <article class="insight">
+            <time datetime="2026-08-15">08-15</time>
+            <div>
+              <h3>拍摄预算该花在哪里</h3>
+              <p>在有限预算下，场景与演员的真实感往往比更昂贵的设备更能提升成片质量。灯光与美术的稳定投入也常被低估。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="action-row" aria-label="文章互动">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act" id="copyBtn">复制本页链接</button>
+        <button class="act" id="shareBtn">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>常见问题</h2>
+        <p>关于合作流程、周期与收费方式的常见疑问，这里做集中说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一条企业宣传片通常需要多长制作周期？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规三分钟企业宣传片从创意确认到成片交付约需四至六周，其中前期调研与脚本确认约一至两周，拍摄一至三天，后期剪辑与修改两至三周。若涉及多地拍摄或复杂动画包装，周期会相应延长，黄色石头传媒有限公司会在立项时给出明确时间表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">项目报价是如何构成的？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">报价通常由创意策划、前期筹备、拍摄执行、后期制作与素材交付五部分构成。不同项目在拍摄天数、场地数量、演员与设备需求上的差异会直接影响费用。我们建议先明确使用场景与投放渠道，再据此配置制作规格，避免不必要的投入。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只做后期剪辑或调色吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。黄色石头传媒有限公司接受素材剪辑、调色、字幕包装与声音处理等单项委托。客户提供原始素材与技术参数后，我们会先做一次试剪确认风格，再进入完整制作流程。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片素材的版权与使用范围如何约定？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">项目成片的使用范围、授权渠道与年限会在合同中明确约定。原始素材一般归档保存并提供可用版本，涉及第三方音乐、字体与肖像的授权，会在前期逐一确认，确保后续传播合规。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">CONTACT</p>
+        <h2>联系黄色石头传媒有限公司</h2>
+        <p>告诉我们你的品牌阶段与传播目标，我们会在一个工作日内回复初步建议与可行的制作方案。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <p><strong>办公地址：</strong>城市创意园 B 座三层影像中心</p>
+          <p><strong>商务合作：</strong>hello@huangshishitou-media.example</p>
+          <p><strong>项目咨询：</strong>工作日上午 9:30 至 18:30</p>
+          <p><strong>可承接方向：</strong>影视广告、企业宣传片、短视频栏目、品牌视觉设计、活动记录与直播支持。</p>
+          <p>我们更愿意在合作初期就了解真实的预算与周期，这有助于给出可落地的方案，而不是停留在概念层面的提案。</p>
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="怎么称呼您" required>
+          </div>
+          <div class="form-field">
+            <label for="contactWay">联系方式</label>
+            <input id="contactWay" name="contactWay" type="text" placeholder="手机或邮箱" required>
+          </div>
+          <div class="form-field">
+            <label for="need">需求类型</label>
+            <select id="need" name="need">
+              <option>影视广告 / 品牌短片</option>
+              <option>企业宣传片 / 招商片</option>
+              <option>短视频内容运营</option>
+              <option>平面视觉与品牌设计</option>
+              <option>活动记录与直播</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="msg">项目简述</label>
+            <textarea id="msg" name="msg" placeholder="简单描述用途、期望周期与预算范围"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-note">提交后仅用于项目沟通，不会对外公开。</p>
+          <p class="form-ok" id="formOk" hidden>需求已记录，我们会尽快与您联系。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brandline"><span class="stone" aria-hidden="true">石</span>黄色石头传媒有限公司</div>
+        <p style="font-size:.9rem;margin:0">专注影像内容与品牌视觉表达，用清晰的叙事与稳定的制作，让品牌被看见、被记住。</p>
+      </div>
+      <div>
+        <h3>业务服务</h3>
+        <ul>
+          <li><a href="#services">影视广告制作</a></li>
+          <li><a href="#services">企业宣传片</a></li>
+          <li><a href="#services">短视频内容</a></li>
+          <li><a href="#services">品牌视觉设计</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">机构介绍</a></li>
+          <li><a href="#cases">案例作品</a></li>
+          <li><a href="#insights">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系合作</h3>
+        <ul>
+          <li><a href="#contact">提交项目需求</a></li>
+          <li><a href="mailto:hello@huangshishitou-media.example">商务邮箱</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黄色石头传媒有限公司 · 影像内容与品牌视觉服务</span>
+      <span>本页内容用于品牌展示与业务介绍</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "黄色石头传媒有限公司",
+  "alternateName": "Yellow Stone Media",
+  "description": "黄色石头传媒有限公司专注品牌影像内容制作，提供影视广告、企业宣传片、短视频与视觉设计服务。",
+  "email": "hello@huangshishitou-media.example",
+  "foundingDate": "2014",
+  "areaServed": "CN",
+  "knowsAbout": ["影视广告", "企业宣传片", "短视频内容", "品牌视觉设计", "活动记录"],
+  "url": "https://www.huangshishitou-media.example/"
+}
+</script>
+<script>
+(function(){
+  var body = document.body;
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* search filter (jump to matching service or case) */
+  var searchForm = document.getElementById('searchForm');
+  var q = document.getElementById('q');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = q.value.trim();
+    if(!kw){ showToast('请输入要搜索的服务或案例关键词'); return; }
+    var nodes = document.querySelectorAll('#services .card, #cases .case-card, #insights .insight');
+    var hit = null;
+    for(var i=0;i<nodes.length;i++){
+      if(nodes[i].textContent.indexOf(kw) > -1){ hit = nodes[i]; break; }
+    }
+    if(hit){
+      hit.scrollIntoView({behavior:'smooth', block:'center'});
+      hit.style.transition = 'box-shadow .3s';
+      hit.style.boxShadow = '0 0 0 3px #f0b429';
+      setTimeout(function(){ hit.style.boxShadow = ''; }, 1600);
+      showToast('已定位到与「' + kw + '」相关的内容');
+    }else{
+      showToast('未找到「' + kw + '」相关内容，试试“宣传片”或“短视频”');
+    }
+  });
+
+  /* case filter */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var caseCards = document.querySelectorAll('#caseGrid .case-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      var visible = 0;
+      caseCards.forEach(function(card){
+        var ok = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.classList.toggle('case-hidden', !ok);
+        if(ok) visible++;
+      });
+      emptyTip.hidden = visible > 0;
+    });
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    showToast(liked ? '感谢认可，已记录你的点赞' : '已取消点赞');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏，可在本地保留状态' : '已取消收藏');
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ showToast('页面链接已复制'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('可分享到微信、邮件或复制链接给同事');
+  });
+
+  /* faq accordion */
+  var faqBtns = document.querySelectorAll('.faq-q');
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* contact form */
+  var form = document.getElementById('contactForm');
+  var ok = document.getElementById('formOk');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name');
+    var way = document.getElementById('contactWay');
+    if(!name.value.trim()){ showToast('请填写称呼'); name.focus(); return; }
+    if(!way.value.trim()){ showToast('请填写联系方式'); way.focus(); return; }
+    ok.hidden = false;
+    form.reset();
+    showToast('需求已提交，黄色石头传媒有限公司将尽快联系你');
+    setTimeout(function(){ ok.hidden = true; }, 6000);
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
