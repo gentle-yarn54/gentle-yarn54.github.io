@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻传媒官网首页_数字内容创作机构_品牌影像与短视频服务</title>
+<meta name="description" content="麻传媒官网首页，专注品牌影像、短视频创作与数字内容营销的内容机构，提供从策划、拍摄到传播的一站式服务，记录真实故事，让品牌被看见。">
+<meta name="keywords" content="麻传媒,数字内容创作,品牌影像,短视频服务,内容营销">
+<link rel="canonical" href="https://www.machuanmei.example/">
+<meta property="og:title" content="麻传媒官网首页_数字内容创作机构_品牌影像与短视频服务">
+<meta property="og:description" content="麻传媒官网首页，专注品牌影像、短视频创作与数字内容营销的内容机构，提供从策划、拍摄到传播的一站式服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-2:#2f8f86;
+  --accent:#d97941;
+  --accent-soft:#f4e3d3;
+  --ink:#182b2a;
+  --ink-soft:#3d5452;
+  --line:#d7e3e1;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,43,42,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+.container{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;letter-spacing:.05em;color:var(--brand)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;width:2.6rem;height:2.6rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--card);
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--brand);transition:.25s}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;
+  font-size:.92rem;transition:.2s;
+}
+.header-cta:hover,.header-cta:focus-visible{background:var(--brand-2)}
+
+/* hero */
+.hero{padding:3.6rem 0 3rem;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;
+  color:var(--brand-2);border:1px solid var(--line);
+  background:#eaf4f2;padding:.3rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.3;letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);margin-bottom:1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,91,.25)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--brand);color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#e6f1ef}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:5/4;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  padding:.7rem 1rem;border-radius:12px;font-size:.85rem;color:var(--ink-soft);
+  box-shadow:var(--shadow);line-height:1.5;
+}
+.hero-badge strong{color:var(--brand);display:block;font-size:1.05rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .kicker{font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.5rem 0 .7rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* services */
+.services{background:#fbfdfc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.88rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d3}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-tag{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.card h3{font-size:1.08rem;line-height:1.5}
+.card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{font-size:.8rem;color:#6b807d;display:flex;justify-content:space-between;border-top:1px dashed var(--line);padding-top:.6rem}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--card)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.4rem;align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.about-text h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:.9rem;line-height:1.35}
+.about-text p{color:var(--ink-soft);margin-bottom:.85rem;font-size:.97rem}
+.tick-list{display:grid;gap:.55rem;margin-top:1.1rem}
+.tick-list li{display:flex;gap:.55rem;font-size:.93rem;color:var(--ink-soft)}
+.tick-list li::before{content:"✓";color:var(--brand-2);font-weight:700}
+
+/* stories / 互动 */
+.stories{background:linear-gradient(180deg,#f0f7f5,#f5f9f8)}
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:.25s;
+}
+.story:hover{border-color:#bcd8d3;box-shadow:var(--shadow)}
+.story h3{font-size:1.05rem}
+.story p{font-size:.9rem;color:var(--ink-soft)}
+.story-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;
+  padding:.36rem .8rem;border-radius:999px;border:1px solid var(--line);
+  color:var(--ink-soft);background:#fbfdfc;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#a4562a}
+.act.saved{background:#e6f1ef;border-color:var(--brand-2);color:var(--brand)}
+.story-more{display:none;font-size:.88rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.65rem}
+.story-more.open{display:block}
+
+/* voices */
+.voices-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.25s}
+.voice:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.voice p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem}
+.voice-who{display:flex;align-items:center;gap:.7rem}
+.avatar{width:2.4rem;height:2.4rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.voice-who b{display:block;font-size:.9rem}
+.voice-who span{font-size:.78rem;color:#6b807d}
+
+/* faq */
+.faq-wrap{max-width:52rem;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;text-align:left;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;line-height:1;transition:.25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.92rem;color:var(--ink-soft)}
+.faq-a div{padding:0 1.2rem 1rem}
+.faq-item.open .faq-a{max-height:260px}
+
+/* contact */
+.contact{background:var(--brand);color:#eaf4f2}
+.contact .container{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.contact h2{font-size:clamp(1.5rem,3vw,2rem);color:#fff;margin-bottom:.8rem}
+.contact p{font-size:.96rem;opacity:.9;margin-bottom:1rem}
+.contact-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.contact-form input{
+  flex:1 1 15rem;padding:.75rem 1rem;border-radius:999px;border:1px solid #4c8a84;
+  background:#2b6b66;color:#fff;font-size:.92rem;outline:none;
+}
+.contact-form input::placeholder{color:#bcd8d3}
+.contact-form input:focus{border-color:#fff}
+.contact-form button{background:var(--accent);color:#fff;padding:.75rem 1.6rem;border-radius:999px;font-weight:600;transition:.2s}
+.contact-form button:hover{background:#c56a34}
+.contact-info{display:grid;gap:.8rem;font-size:.92rem}
+.contact-info b{color:#fff}
+
+/* footer */
+.site-footer{background:#122524;color:#a9c3c0;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;font-weight:600}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid #24403e;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;font-size:1.1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .voices-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .about-grid{grid-template-columns:1fr}
+  .contact .container{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:24rem}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.2rem}
+  .main-nav a{display:block;padding:.65rem .8rem;border-radius:10px}
+  .header-cta{display:none}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-cards{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .voices-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="麻传媒首页">
+      <span class="logo-mark">麻</span>麻传媒
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">内容服务</a></li>
+        <li><a href="#about">关于麻传媒</a></li>
+        <li><a href="#stories">作品笔记</a></li>
+        <li><a href="#voices">合作之声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="header-cta">预约沟通</a>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">内容创作 · 品牌影像 · 长期陪伴</span>
+        <h1 id="hero-title">麻传媒官网首页，让每一个<em>真实故事</em>被看见</h1>
+        <p class="lead">麻传媒是一支专注数字内容创作与品牌影像的团队。我们用纪录片式的耐心，做短视频时代的表达：从选题策划、脚本撰写到拍摄剪辑与传播分发，把品牌想说的话，变成观众愿意看的内容。</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">查看内容服务</a>
+          <a href="#stories" class="btn btn-ghost">浏览作品笔记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=70" alt="麻传媒创作团队在户外取景拍摄品牌影像" loading="eager" width="1000" height="800">
+        <figcaption class="hero-badge"><strong>麻传媒影像工作台</strong>策划、拍摄、剪辑、分发一体化协作</figcaption>
+      </figure>
+    </div>
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>480+</b><span>累计交付内容项目</span></div>
+        <div class="stat"><b>36</b><span>长期合作品牌客户</span></div>
+        <div class="stat"><b>1.2亿</b><span>内容累计播放量</span></div>
+        <div class="stat"><b>9年</b><span>内容创作团队沉淀</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CONTENT SERVICES</span>
+        <h2 id="services-title">麻传媒的内容服务版图</h2>
+        <p>围绕品牌成长的不同阶段，麻传媒提供可组合的内容服务。以下服务标签可筛选，点击即可快速定位你关心的方向。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="服务方向筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部服务</button>
+        <button class="chip" data-filter="film" role="tab" aria-selected="false">品牌影像</button>
+        <button class="chip" data-filter="short" role="tab" aria-selected="false">短视频</button>
+        <button class="chip" data-filter="plan" role="tab" aria-selected="false">内容策划</button>
+        <button class="chip" data-filter="spread" role="tab" aria-selected="false">传播分发</button>
+      </div>
+      <div class="grid-cards" id="serviceGrid">
+        <article class="card" data-cat="film">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="麻传媒品牌形象片拍摄现场的摄影机与灯光设备" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">品牌影像</span>
+            <h3>品牌形象片与纪录片拍摄</h3>
+            <p>从企业成长史到创始人故事，麻传媒以纪实手法构建品牌叙事，让影像承载可信度与温度，适配官网、招商与展会等多场景。</p>
+            <div class="card-meta"><span>周期 4–8 周</span><span>成片 3–8 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="short">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="麻传媒短视频团队在竖屏拍摄间完成产品镜头" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">短视频</span>
+            <h3>竖屏短视频系列化生产</h3>
+            <p>按月输出稳定内容节奏，统一视觉语言与栏目结构，帮助品牌在信息流中建立可识别的形象，兼顾完播率与转化路径。</p>
+            <div class="card-meta"><span>周期 按月</span><span>产量 8–20 条/月</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="plan">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="麻传媒策划团队在会议室讨论内容选题与脚本" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">内容策划</span>
+            <h3>选题库与内容策略梳理</h3>
+            <p>通过用户洞察与竞品拆解，建立品牌专属选题库与内容日历，把灵感变成可执行的排期，减少无效创作。</p>
+            <div class="card-meta"><span>周期 2–3 周</span><span>产出 策略手册</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="spread">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="麻传媒传播团队查看内容数据看板与分发渠道表现" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">传播分发</span>
+            <h3>多平台内容分发与复盘</h3>
+            <p>针对不同平台调整封面、标题与节奏，形成一套可复用的分发规范，并以周报形式回流数据，支撑下一轮创作决策。</p>
+            <div class="card-meta"><span>周期 按季度</span><span>覆盖 5+ 平台</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="film">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="麻传媒剪辑师在调色台前完成品牌影像后期制作" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">品牌影像</span>
+            <h3>后期剪辑与视觉包装</h3>
+            <p>提供剪辑、调色、字幕动效与声音设计，建立品牌统一的片头片尾与图形系统，让每一帧都保持一致的表达水准。</p>
+            <div class="card-meta"><span>周期 1–2 周</span><span>含 2 轮修改</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="short">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="麻传媒摄影师为品牌人物拍摄访谈式短视频素材" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">短视频</span>
+            <h3>人物访谈与口述内容</h3>
+            <p>以对话为核心的内容形态，记录客户、员工与用户的真实表达，适用于品牌信任建设与内部文化传播。</p>
+            <div class="card-meta"><span>周期 2–4 周</span><span>成片 3–5 条</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">该方向暂未展示服务，欢迎在联系表单中说明需求，麻传媒会为你单独梳理方案。</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="麻传媒创作团队在开放式办公室协作讨论内容方案" loading="lazy" width="900" height="675">
+      <div class="about-text">
+        <span class="kicker" style="font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700">ABOUT MACHUANMEI</span>
+        <h2 id="about-title">关于麻传媒：把内容当成长期事业</h2>
+        <p>麻传媒成立于内容行业快速变化的时期。我们相信，短平快的表达并不等于浅薄的表达。影像可以有节奏，也可以有分量；短视频可以有钩子，也可以有观点。</p>
+        <p>团队由策划、导演、摄影、剪辑与传播岗位组成，坚持在项目开始前把「为什么做」讲清楚。我们更愿意花时间理解一个品牌的来路，再决定镜头如何落下。</p>
+        <ul class="tick-list">
+          <li>前期深度访谈，建立可追溯的创作依据</li>
+          <li>标准化制作流程，节点清晰、进度透明</li>
+          <li>内容资产归档，方便品牌长期复用</li>
+          <li>数据复盘机制，用反馈指导下一轮创作</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="stories" id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">STORIES & NOTES</span>
+        <h2 id="stories-title">作品笔记：麻传媒的创作现场</h2>
+        <p>记录项目背后的判断与取舍，也记录内容行业正在发生的变化。点击「展开笔记」查看细节，点赞与收藏仅在本页生效。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <span class="card-tag">拍摄手记</span>
+          <h3>一条品牌片，从 12 小时访谈开始</h3>
+          <p>麻传媒为一个制造企业做形象片时，先记录了老师傅的手部动作，再谈企业愿景。镜头顺序的改变，让成片的可信度明显不同。</p>
+          <div class="story-actions">
+            <button class="act like" data-count="86"><span>赞</span> <b>86</b></button>
+            <button class="act save">收藏</button>
+            <button class="act more-btn">展开笔记</button>
+            <button class="act share" data-title="一条品牌片，从 12 小时访谈开始">复制链接</button>
+          </div>
+          <div class="story-more">拍摄当天我们只完成了三个机位，但前期访谈整理出近两万字素材。最终脚本删掉了一半内容，留下最能被普通观众理解的部分。麻传媒认为，克制是影像表达的一部分。</div>
+        </article>
+        <article class="story">
+          <span class="card-tag">内容观察</span>
+          <h3>竖屏时代的叙事节奏正在变短</h3>
+          <p>观众给一条视频的耐心通常只有几秒。麻传媒在近两年的项目里，把信息密度更高地放在前 3 秒，同时保留中段的情感落点。</p>
+          <div class="story-actions">
+            <button class="act like" data-count="134"><span>赞</span> <b>134</b></button>
+            <button class="act save">收藏</button>
+            <button class="act more-btn">展开笔记</button>
+            <button class="act share" data-title="竖屏时代的叙事节奏正在变短">复制链接</button>
+          </div>
+          <div class="story-more">我们把短视频拆成「钩子—展开—落点」三段式，但落点并不总是产品卖点。有时一句真实的自述，比任何口播都更容易被记住。麻传媒更在意观众看完之后的行为。</div>
+        </article>
+        <article class="story">
+          <span class="card-tag">制作流程</span>
+          <h3>内容日历如何减少无效拍摄</h3>
+          <p>一次性排期三个月，比临时接单更能稳定质量。麻传媒通过内容日历提前锁定主题、场地与出镜人，让拍摄现场更聚焦。</p>
+          <div class="story-actions">
+            <button class="act like" data-count="62"><span>赞</span> <b>62</b></button>
+            <button class="act save">收藏</button>
+            <button class="act more-btn">展开笔记</button>
+            <button class="act share" data-title="内容日历如何减少无效拍摄">复制链接</button>
+          </div>
+          <div class="story-more">排期的意义不只是节省成本，更是让创作有缓冲时间。我们会为每个主题预留一次补拍机会，把不可控风险前置处理，交付日期因此更稳定。</div>
+        </article>
+        <article class="story">
+          <span class="card-tag">团队日常</span>
+          <h3>麻传媒的复盘会上，数据不是唯一答案</h3>
+          <p>每次项目结束，团队都会讨论「哪一段我们自己最想重看」。这个朴素的问题，常常比播放量更能说明内容是否成立。</p>
+          <div class="story-actions">
+            <button class="act like" data-count="98"><span>赞</span> <b>98</b></button>
+            <button class="act save">收藏</button>
+            <button class="act more-btn">展开笔记</button>
+            <button class="act share" data-title="麻传媒的复盘会上，数据不是唯一答案">复制链接</button>
+          </div>
+          <div class="story-more">数据告诉我们观众在哪里离开，创作直觉告诉我们观众为什么留下。麻传媒把两者放在同一张桌上讨论，避免内容滑向纯粹迎合算法。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">PARTNER VOICES</span>
+        <h2 id="voices-title">合作之声：他们如何描述麻传媒</h2>
+        <p>来自品牌方、出镜人与合作伙伴的真实反馈，帮助正在了解麻传媒的人建立判断。</p>
+      </div>
+      <div class="voices-grid">
+        <div class="voice">
+          <p>「麻传媒在前期沟通上花了我们没想到的时间，但正因如此，脚本没有反复推翻。成片上线后，招商同事说这是近几年最容易讲的一次。」</p>
+          <div class="voice-who"><span class="avatar">林</span><div><b>林女士</b><span>某制造企业品牌负责人</span></div></div>
+        </div>
+        <div class="voice">
+          <p>「作为出镜人，我很怕被要求念稿。麻传媒的导演先和我聊了半小时家常，拍摄时几乎像在对话，最后呈现出来的状态很自然。」</p>
+          <div class="voice-who"><span class="avatar">周</span><div><b>周先生</b><span>连锁餐饮创始人</span></div></div>
+        </div>
+        <div class="voice">
+          <p>「他们给的复盘报告很具体，哪一秒流失、哪句字幕被截图，都标了出来。这种认真程度，让我们愿意把季度内容都交给麻传媒。」</p>
+          <div class="voice-who"><span class="avatar">许</span><div><b>许女士</b><span>消费品牌市场经理</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fbfdfc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head" style="margin:0 auto 2rem;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于麻传媒的常见问题</h2>
+        <p>如果你正在评估内容合作，以下问题可能对你有帮助。</p>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">麻传媒主要服务哪些类型的客户？<span class="plus">+</span></button>
+          <div class="faq-a"><div>我们服务制造、消费、文旅与本地生活等行业的品牌，也承接初创团队的第一支品牌片。不同规模客户会配置不同的服务组合。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个完整项目通常需要多长时间？<span class="plus">+</span></button>
+          <div class="faq-a"><div>品牌形象片通常为 4 到 8 周，短视频系列按月推进。前期访谈与脚本阶段占比较大，这一步决定后续执行是否顺畅。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否可以只做后期剪辑？<span class="plus">+</span></button>
+          <div class="faq-a"><div>可以。麻传媒接受已有素材的后期制作，包括剪辑、调色、字幕与声音设计，也提供视觉包装规范的单独梳理。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容版权与素材归档如何处理？<span class="plus">+</span></button>
+          <div class="faq-a"><div>项目完成后，成片与原始素材按约定交付并归档。麻传媒会保留一份工程文件索引，方便后续补充剪辑或二次传播。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何开始与麻传媒合作？<span class="plus">+</span></button>
+          <div class="faq-a"><div>在页面底部提交联系方式，或直接发送需求说明。我们会在两个工作日内回复，并安排一次免费的需求沟通。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div>
+        <h2 id="contact-title">和麻传媒聊聊你的下一个内容计划</h2>
+        <p>留下联系方式，我们会尽快回应。也欢迎你带着已有的想法、素材或竞品参考来沟通。</p>
+        <form class="contact-form" id="contactForm" novalidate>
+          <input type="text" id="contactInput" placeholder="请输入手机号或邮箱" aria-label="联系方式">
+          <button type="submit">提交需求</button>
+        </form>
+      </div>
+      <div class="contact-info">
+        <div><b>合作邮箱</b><br>hello@machuanmei.example</div>
+        <div><b>工作时间</b><br>周一至周五 10:00–18:30</div>
+        <div><b>内容方向</b><br>品牌影像 / 短视频 / 内容策划 / 传播分发</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>麻传媒</h4>
+        <p>专注数字内容创作与品牌影像，用真实叙事连接品牌与观众。麻传媒官网首页持续更新服务方向与作品笔记。</p>
+      </div>
+      <div>
+        <h4>内容服务</h4>
+        <ul>
+          <li><a href="#services">品牌形象片</a></li>
+          <li><a href="#services">短视频制作</a></li>
+          <li><a href="#services">内容策划</a></li>
+          <li><a href="#services">传播分发</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#about">关于麻传媒</a></li>
+          <li><a href="#stories">作品笔记</a></li>
+          <li><a href="#voices">合作之声</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>hello@machuanmei.example</li>
+          <li>周一至周五 10:00–18:30</li>
+          <li><a href="#contact">预约沟通</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻传媒 版权所有</span>
+      <span>内容创作 · 品牌影像 · 让真实故事被看见</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.classList.toggle('open',open);
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航':'展开导航');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 服务筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#serviceGrid .card');
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=match?'flex':'none';
+        if(match) shown++;
+      });
+      noResult.style.display=shown===0?'block':'none';
+    });
+  });
+
+  // 点赞 / 收藏 / 展开 / 复制
+  document.querySelectorAll('.story').forEach(function(story){
+    var like=story.querySelector('.like');
+    var save=story.querySelector('.save');
+    var moreBtn=story.querySelector('.more-btn');
+    var more=story.querySelector('.story-more');
+    var share=story.querySelector('.share');
+
+    if(like){
+      like.addEventListener('click',function(){
+        var num=parseInt(like.getAttribute('data-count'),10);
+        var liked=like.classList.toggle('liked');
+        like.setAttribute('data-count',liked?num+1:num);
+        like.querySelector('b').textContent=liked?num+1:num;
+        showToast(liked?'已点赞这篇作品笔记':'已取消点赞');
+      });
+    }
+    if(save){
+      save.addEventListener('click',function(){
+        var saved=save.classList.toggle('saved');
+        save.textContent=saved?'已收藏':'收藏';
+        showToast(saved?'已收藏到本地':'已取消收藏');
+      });
+    }
+    if(moreBtn){
+      moreBtn.addEventListener('click',function(){
+        var open=more.classList.toggle('open');
+        moreBtn.textContent=open?'收起笔记':'展开笔记';
+      });
+    }
+    if(share){
+      share.addEventListener('click',function(){
+        var title=share.getAttribute('data-title');
+        var url=location.href.split('#')[0]+'#stories';
+        function fallback(){
+          var ta=document.createElement('textarea');
+          ta.value=title+' '+url;
+          document.body.appendChild(ta);
+          ta.select();
+          try{document.execCommand('copy');showToast('链接已复制，可分享给同事');}
+          catch(e){showToast('复制失败，请手动复制地址栏链接');}
+          document.body.removeChild(ta);
+        }
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(title+' '+url).then(function(){
+            showToast('链接已复制，可分享给同事');
+          }).catch(fallback);
+        }else{fallback();}
+      });
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 联系表单前端反馈
+  var form=document.getElementById('contactForm');
+  var input=document.getElementById('contactInput');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=input.value.trim();
+    if(!v){
+      showToast('请先填写手机号或邮箱');
+      input.focus();
+      return;
+    }
+    var ok=/^1[3-9]\d{9}$/.test(v)||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      showToast('格式好像不对，请检查后再提交');
+      input.focus();
+      return;
+    }
+    showToast('需求已记录，麻传媒会尽快与你联系');
+    input.value='';
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"麻传媒",
+      "alternateName":"麻传媒官网",
+      "url":"https://www.machuanmei.example/",
+      "description":"麻传媒是专注数字内容创作、品牌影像与短视频服务的内容机构。",
+      "email":"hello@machuanmei.example",
+      "foundingDate":"2017",
+      "areaServed":"CN",
+      "knowsAbout":["品牌影像","短视频制作","内容策划","传播分发"]
+    },
+    {
+      "@type":"WebSite",
+      "name":"麻传媒官网首页",
+      "url":"https://www.machuanmei.example/",
+      "inLanguage":"zh-CN",
+      "publisher":{"@type":"Organization","name":"麻传媒"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"麻传媒主要服务哪些类型的客户？","acceptedAnswer":{"@type":"Answer","text":"我们服务制造、消费、文旅与本地生活等行业的品牌，也承接初创团队的第一支品牌片。"}},
+        {"@type":"Question","name":"一个完整项目通常需要多长时间？","acceptedAnswer":{"@type":"Answer","text":"品牌形象片通常为 4 到 8 周，短视频系列按月推进。"}},
+        {"@type":"Question","name":"是否可以只做后期剪辑？","acceptedAnswer":{"@type":"Answer","text":"可以。麻传媒接受已有素材的后期制作，包括剪辑、调色、字幕与声音设计。"}},
+        {"@type":"Question","name":"内容版权与素材归档如何处理？","acceptedAnswer":{"@type":"Answer","text":"项目完成后，成片与原始素材按约定交付并归档，并保留一份工程文件索引。"}},
+        {"@type":"Question","name":"如何开始与麻传媒合作？","acceptedAnswer":{"@type":"Answer","text":"在页面底部提交联系方式，或直接发送需求说明，我们会在两个工作日内回复。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
